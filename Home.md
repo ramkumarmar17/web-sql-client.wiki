@@ -1,4 +1,7 @@
-# WebSQLClient 
+# Web SQL Client 
+
+### App Snapshot
+![Snapshot](https://github.com/ramkumarmar17/web-sql-client/blob/master/WebSqlClient.png)
 
 ### Supported Browsers
 * Chrome
@@ -16,4 +19,3 @@
 * Update/Verify Connection strings in appsettings.json 
 * Run WebSqlClient.exe as Administrator
 * Access the app from Chrome: http://localhost:5000/websqlclient.html
-
