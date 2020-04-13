@@ -19,3 +19,6 @@
 * Update/Verify Connection strings in appsettings.json 
 * Run WebSqlClient.exe as Administrator
 * Access the app from Chrome: http://localhost:5000/websqlclient.html
+
+### Tech
+ReactJS, Bootstrap, CSS3, ASP.Net WebAPI
