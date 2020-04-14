@@ -21,4 +21,4 @@
 * Access the app from Chrome: http://localhost:5000/websqlclient.html
 
 ### Tech
-ReactJS, Bootstrap, CSS3, ASP.Net WebAPI
+ReactJS, Bootstrap, CSS3, ASP.Net Core WebAPI
