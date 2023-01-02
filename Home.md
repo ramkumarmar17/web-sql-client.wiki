@@ -1,7 +1,7 @@
 # Web SQL Client 
 
 ### App Snapshot
-![Snapshot](https://github.com/ramkumarmar17/web-sql-client/blob/master/WebSqlClient.png)
+![WebSqlClient](https://user-images.githubusercontent.com/46394226/210209853-56225d8e-8cef-4424-8da4-4e8ee4c2a3e5.jpg)
 
 ### Supported Browsers
 * Chrome
